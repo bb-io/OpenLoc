@@ -8,7 +8,7 @@ public class WorkflowStepResponse
     {
         AssigneeId = dto.AssigneeId;
         Deadline = dto.Deadline;
-        JobId = dto.JobId;
+        JobId = dto.WorkflowStepId;
         IsLastStep = dto.IsLastStep;
         Name = dto.Name;
         Order = dto.Order;
@@ -19,7 +19,7 @@ public class WorkflowStepResponse
     public string? AssigneeId { get; set; }
     [Display("Deadline", Description = "When the work is due.")]
     public DateTime? Deadline { get; set; }
-    [Display("Job ID", Description = "The job identifier, representing one file in one target language.")]
+    [Display("Workflow step ID", Description = "The identifier of this workflow step. It is not the job ID.")]
     public string JobId { get; set; } = string.Empty;
     [Display("Is last step", Description = "Whether completing this step also completes the job.")]
     public bool IsLastStep { get; set; }
